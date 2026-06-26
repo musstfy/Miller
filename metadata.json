@@ -1,0 +1,6 @@
+{
+  "name": "MILLER",
+  "description": "Meet, Interact, Learn, Link, Engage, Relate - A premium multi-functional social community, messaging, AI learning, and entertainment platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
